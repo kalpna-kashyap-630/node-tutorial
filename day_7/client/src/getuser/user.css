@@ -1,0 +1,28 @@
+
+.userTable {
+    width: 60%;
+    margin:50px auto;
+    background-color: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow:1px 1px 8px rgba(red, green, blue, alpha);
+}
+
+.userTable table {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.userTable table thead th{
+    background-color: rgb(149, 52, 168);
+    color:white;
+    text-align: center;
+    vertical-align: middle ;
+}
+.userTable table tbody td{
+    text-align: center;
+ 
+}
+.actionButton button {
+    margin:0 10px;
+}

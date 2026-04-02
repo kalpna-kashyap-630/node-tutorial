@@ -1,0 +1,68 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+form{
+  width: 1170px;
+  margin:auto;
+  display:flex;
+  gap:20px;
+}
+form input{
+  height: 50px;
+  flex-basis:80%;
+  
+}
+form button{
+  height: 55px;
+  flex-basis:20%;
+  background-color: rgb(8, 8, 8);
+  color:yellowgreen;
+  font-weight: bold;
+  font-size: 30px;
+  
+}
+.outerDiv{
+  /* width: 900px;
+  margin:auto;
+  float:left; */
+
+  width: 920px;
+  margin:auto;
+  margin-left: 55px;
+  display:flexbox;
+  float: left;
+}
+.outerDiv ul{ 
+  margin:0px;
+  margin-top: 50px;
+  padding:0px;
+  list-style: none;
+}
+.outerDiv ul li{
+  color:white;
+  text-align: left;
+  font-size: 30px;
+  margin-bottom:20px;
+  position:relative;
+  padding:10px;
+  background-color: black;
+}
+
+.outerDiv ul li span{
+  right:20px;
+  cursor: pointer;
+  position: absolute;
+}
